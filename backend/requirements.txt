@@ -1,0 +1,44 @@
+# Web Framework & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+
+# Database & Migrations
+sqlalchemy==2.0.36
+pymysql==1.1.1
+cryptography==44.0.0
+alembic==1.14.0
+aiosqlite==0.20.0
+
+# Caching, Queueing & Rate Limiting
+redis==5.2.1
+celery==5.4.0
+slowapi==0.1.9
+
+# RAG, Embeddings & Document Processing
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-text-splitters==0.3.4
+sentence-transformers==3.3.1
+faiss-cpu==1.9.0.post1
+pypdf==5.1.0
+python-docx==1.1.2
+numpy==1.26.4
+
+# HTTP Clients, Retries & Image Processing
+httpx==0.28.1
+tenacity==9.0.0
+pillow==11.0.0
+
+# Monitoring & Security
+prometheus-client==0.21.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Testing & Benchmarking
+pytest==8.3.4
+pytest-asyncio==0.25.0
+locust==2.32.5
+reportlab==4.2.5

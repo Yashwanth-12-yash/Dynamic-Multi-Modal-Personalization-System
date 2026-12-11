@@ -1,0 +1,41 @@
+# Environment & secrets
+.env
+*.env.local
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local storage & runtime artifacts
+backend/data/
+generated_assets/*.png
+generated_assets/*.jpg
+generated_assets/*.webp
+!generated_assets/.gitkeep
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.tsbuildinfo
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,32 @@
+[
+  {
+    "brand_name": "Aether Audio",
+    "product_name": "Aether Studio Pro Wireless Headphones",
+    "product_description": "Flagship hybrid active noise-canceling over-ear wireless headphones with 45-hour battery life, lossless LDAC audio, and aerospace aluminum earcups.",
+    "tier": "premium"
+  },
+  {
+    "brand_name": "Aether Audio",
+    "product_name": "Aether Air Lite Wireless Headphones",
+    "product_description": "Lightweight everyday wireless headphones with punchy dynamic bass, 32-hour battery, fast USB-C charging, and comfortable memory-foam cushions.",
+    "tier": "affordable"
+  },
+  {
+    "brand_name": "Aether Audio",
+    "product_name": "Aether Pulse ANC Earbuds",
+    "product_description": "Compact true-wireless earbuds featuring adaptive transparency mode, dual-beam microphones, and IPX5 sweat resistance.",
+    "tier": "mid-range"
+  },
+  {
+    "brand_name": "Veloce Wear",
+    "product_name": "Veloce Pace Watch X",
+    "product_description": "Dual-band GPS multisport smartwatch with sapphire lens, 14-day battery endurance, and real-time cadence analytics.",
+    "tier": "premium"
+  },
+  {
+    "brand_name": "Veloce Wear",
+    "product_name": "Veloce Aero Training Jacket",
+    "product_description": "Breathable wind-resistant running shell crafted from recycled ripstop fibers with 360-degree reflective safety trim.",
+    "tier": "mid-range"
+  }
+]
